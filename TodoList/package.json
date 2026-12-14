@@ -32,5 +32,11 @@
   },
   "jest": {
     "preset": "react-native"
+  },
+  "overrides": {
+    "cross-spawn": "^6.0.8"
+  },
+  "resolutions": {
+    "cross-spawn": "^6.0.8"
   }
 }
